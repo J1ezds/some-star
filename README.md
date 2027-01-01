@@ -1134,6 +1134,7 @@
 - [Axianke/arl_scan](https://github.com/Axianke/arl_scan) - arl灯塔自动化扫描工具
 - [BDisp/unlocker](https://github.com/BDisp/unlocker) - VMware Workstation macOS
 - [BIT-NSC/CTFd-owl](https://github.com/BIT-NSC/CTFd-owl) - Dynamic Check Challenges with docker-compose for CTFd V3.4.0+.
+- [Bencibr/bugx](https://github.com/Bencibr/bugx) - AI code-audit agent inside Claude Code, Codex, Cline, OpenCode & ZCode — coverage ledger, reproducible findings, hash-chained evidence. AI 代码审计 Agent，装进你现有的 AI 编程助手。
 - [BruceFeIix/picker](https://github.com/BruceFeIix/picker) - 
 - [BugTraceAI/BugTraceAI-CLI](https://github.com/BugTraceAI/BugTraceAI-CLI) - Agentic web-scanning engine with a terminal workspace, specialist tools, browser validation, reports, REST and MCP.
 - [CHYbeta/OddProxyDemo](https://github.com/CHYbeta/OddProxyDemo) - 
@@ -1418,6 +1419,7 @@
 - [paralax/awesome-honeypots](https://github.com/paralax/awesome-honeypots) - an awesome list of honeypot resources
 - [phith0n/mooder](https://github.com/phith0n/mooder) - Mooder是一款开源、安全、简洁、强大的团队内部知识分享平台。
 - [possib1e/ffuf](https://github.com/possib1e/ffuf) - ffuf平时使用习惯改造脚本
+- [pulseio76/ArgusMind](https://github.com/pulseio76/ArgusMind) - AI 驱动的多 Agent 自主代码安全审计：审计计划、危险 Sink 发现与调用链分析；AI-driven multi-agent autonomous code security auditor — audit planning, sink discovery & call-chain analysis;
 - [pureqh/bypasswaf](https://github.com/pureqh/bypasswaf) - 关于安全狗和云锁的自动化绕过脚本
 - [pureqh/webshell](https://github.com/pureqh/webshell) - 免杀webshell生成工具
 - [pywebio/PyWebIO](https://github.com/pywebio/PyWebIO) - Write interactive web app in script way.
